@@ -19,7 +19,7 @@
 			- it's best to test if the pod can be added successfully to an Xcode project
 				- push updated podspec to branch
 				-  create a new Xcode project which contains a Podfile
-					- `pod 'Mobile-Buy-SDK', :git => 'https://github.com/Shopify/mobile-buy-sdk-ios.git'`
+					- `pod 'Mobile-Buy-SDK', :git => 'https://github.com/Shopify/mobile-buy-sdk-ios.git', :branch => 'release/VERSION_NUMBER'`
 				- run `pod install` or `pod update`
 	- Carthage
 		-  Testing
