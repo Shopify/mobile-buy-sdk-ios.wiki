@@ -1,4 +1,4 @@
-* update version numbers in project (use semantic versioning)
+* update version numbers in project (`VERSION_NUMBER` - use semantic versioning)
 	- Info.plist —> Bundle versions string, short
 	- `CURRENT_PROJECT_VERSION`
 
@@ -30,10 +30,10 @@
 
 * verify that all sample apps work
 
-* Create a release branch 
+* Create a release branch (RELEASE_BRANCH)
 	- (follow naming convention: `release/VERSION_NUMBER`)
 
-* Create a pull request (master <— release branch)
+* Create a pull request (`master` <— `RELEASE_BRANCH`)
 	- Title: “Mobile Buy SDK Version `VERSION_NUMBER` Release”
 	- Description
 		- Motivation behind SDK update
@@ -52,7 +52,7 @@
 	- Repo —> Releases
 		- Draft a new release
 		- Create new tag with `VERSION_NUMBER`
-		- Set target to version release branch (?)
+		- Set target to version RELEASE_BRANCH
 		- Release Title: `VERSION_NUMBER`
 		- Description: quick summary of changelog
 			- one line descriptions of major changes
