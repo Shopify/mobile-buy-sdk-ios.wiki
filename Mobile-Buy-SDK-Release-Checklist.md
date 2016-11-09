@@ -1,3 +1,4 @@
+# SDK Release Checklist
 * update version numbers in project (use semantic versioning)
 	- Info.plist —> Bundle versions string, short
 	- CURRENT_PROJECT_VERSION
