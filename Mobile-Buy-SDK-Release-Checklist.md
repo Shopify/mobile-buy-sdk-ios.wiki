@@ -60,7 +60,7 @@
 		- Provide download for the SDK in `zip` and `tar.gz`
 
 - push update to CocoaPods
-	- * you will need to be set up with Trunk in order to update the SDK pod * 
+####  * you will need to be set up with Trunk in order to update the SDK pod * 
 		- `edit Mobile-Buy-SDK.podspec`
 			-	set the new version to VERSION_NUMBER
 			-	set the new tag to VERSION_NUMBER
