@@ -34,7 +34,7 @@
 	- (follow naming convention: `release/VERSION_NUMBER`)
 
 * Create a pull request (master <— release branch)
-	- Title: “Mobile Buy SDK Version VERSION_NUMBER Release”
+	- Title: “Mobile Buy SDK Version `VERSION_NUMBER` Release”
 	- Description
 		- Motivation behind SDK update
 		- If new features are added to the SDK
@@ -51,9 +51,9 @@
 - Create a SDK release on Github
 	- Repo —> Releases
 		- Draft a new release
-		- Create new tag with VERSION_NUMBER
+		- Create new tag with `VERSION_NUMBER`
 		- Set target to version release branch (?)
-		- Release Title: VERSION_NUMBER
+		- Release Title: `VERSION_NUMBER`
 		- Description: quick summary of changelog
 			- one line descriptions of major changes
 				- dont put PR numbers
@@ -63,8 +63,8 @@
 ####  * you will need to be set up with Trunk in order to update the SDK pod * 
 	- Release
 		- `edit Mobile-Buy-SDK.podspec`
-			-	set the new version to VERSION_NUMBER
-			-	set the new tag to VERSION_NUMBER
+			-	set the new version to `VERSION_NUMBER`
+			-	set the new tag to `VERSION_NUMBER`
 		-	run `pod lib lint` to to test the syntax of the .podspec file
 		-	`git add -A && git commit -m "Release VERSION_NUMBER."`
 		-	`git tag 'VERSION_NUMBER'`
