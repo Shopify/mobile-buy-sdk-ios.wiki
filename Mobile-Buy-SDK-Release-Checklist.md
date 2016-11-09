@@ -46,7 +46,7 @@
 			- don’t list if there are too many
 		- Tag relevant people
 
-####  * Merge in PR before continuing * 
+####  * Merge PR before continuing * 
 
 - Create a SDK release on Github
 	- Repo —> Releases
