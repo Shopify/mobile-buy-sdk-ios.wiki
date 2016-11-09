@@ -1,6 +1,6 @@
 * update version numbers in project (use semantic versioning)
 	- Info.plist —> Bundle versions string, short
-	- CURRENT_PROJECT_VERSION
+	- `CURRENT_PROJECT_VERSION`
 
 * update CocoaPods
 	- `Mobile-Buy-SDK.podspec` —> `s.version = VERSION_NUMBER`
