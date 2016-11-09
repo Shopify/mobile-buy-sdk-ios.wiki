@@ -30,7 +30,7 @@
 
 * verify that all sample apps work
 
-* Create a release branch (RELEASE_BRANCH)
+* Create a release branch (`RELEASE_BRANCH`)
 	- (follow naming convention: `release/VERSION_NUMBER`)
 
 * Create a pull request (`master` <— `RELEASE_BRANCH`)
