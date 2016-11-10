@@ -38,10 +38,9 @@
 	- Title: “Mobile Buy SDK Version `VERSION_NUMBER` Release”
 	- Description
 		- Motivation behind SDK update
-		- If new features are added to the SDK
-			- List most significant external changes
-				- List changes to APIs
-			- List internal changes
+		- List most significant external changes
+			- List changes to APIs
+		- List internal changes
 		- How to configure the new version of the SDK (if setup has changed)
 		- Reference `CHANGELOG.md`
 		- Tag relevant people
