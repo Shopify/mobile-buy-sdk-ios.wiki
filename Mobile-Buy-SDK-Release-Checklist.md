@@ -2,9 +2,6 @@
 	- Info.plist —> Bundle versions string, short
 	- `CURRENT_PROJECT_VERSION`
 
-* update CocoaPods
-	- `Mobile-Buy-SDK.podspec` —> `s.version = VERSION_NUMBER`
-
 * go over repo's `README.md` and make changes if new version changed anything
 	- Also check for broken links
 
@@ -17,8 +14,8 @@
 	- CocoaPods
 		-  Testing
 			- it's best to test if the pod can be added successfully to an Xcode project
-				- push updated podspec to branch
 				-  create a new Xcode project which contains a Podfile
+					- `pod init` if your project doesn't have a Podfile
 					- `pod 'Mobile-Buy-SDK', :git => 'https://github.com/Shopify/mobile-buy-sdk-ios.git', :branch => 'release/VERSION_NUMBER'`
 				- run `pod install` or `pod update`
 	- Carthage
