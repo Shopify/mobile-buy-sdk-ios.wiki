@@ -43,8 +43,7 @@
 				- List changes to APIs
 			- List internal changes
 		- How to configure the new version of the SDK (if setup has changed)
-		- List all PRs that the pull request touches
-			- don’t list if there are too many
+		- Reference `CHANGELOG.md`
 		- Tag relevant people
 
 ####  * Merge PR before continuing * 
