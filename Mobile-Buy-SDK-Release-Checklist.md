@@ -21,7 +21,7 @@
 	- Carthage
 		-  Testing
 
-			- add `github "Shopify/mobile-buy-sdk-ios" "release/VERSION_NUMBER""` to your Cartfile
+			- add `github "Shopify/mobile-buy-sdk-ios" "release/VERSION_NUMBER"` to your Cartfile
 				- if your project doesn't have a Cartfile
 					- `touch Cartfile`
 					- `open -a Xcode Cartfile`
