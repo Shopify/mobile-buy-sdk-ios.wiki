@@ -20,7 +20,11 @@
 				- run `pod install` or `pod update`
 	- Carthage
 		-  Testing
+
 			- add `github "Shopify/mobile-buy-sdk-ios"` to your Cartfile
+				- if your project doesn't have a Cartfile
+					- `touch Cartfile`
+					- `open -a Xcode Cartfile`
 			- run `carthage update` 
 
 * make sure all tests are running locally
