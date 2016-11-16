@@ -45,6 +45,9 @@
 		- Reference `CHANGELOG.md`
 		- Tag relevant people
 
+* Review SDK Documentation on Shopify's Help Center (https://help.shopify.com/api/sdks/mobile-buy-sdk/ios)
+ 	- Might need to make changes to the documentation repo to reflect changes made in the new version of the SDK
+
 ####  * Merge PR before continuing * 
 
 - Create a SDK release on Github
