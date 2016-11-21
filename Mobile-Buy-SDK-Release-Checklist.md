@@ -37,6 +37,7 @@
 * Create a pull request (`master` <— `RELEASE_BRANCH`)
 	- Title: “Mobile Buy SDK Version `VERSION_NUMBER` Release”
 	- Description
+		- Shopify Mobile Buy SDK banner image
 		- Motivation behind SDK update
 		- List most significant external changes
 			- List changes to APIs
@@ -48,18 +49,23 @@
 * Review SDK Documentation on Shopify's Help Center (https://help.shopify.com/api/sdks/mobile-buy-sdk/ios)
  	- Might need to make changes to the documentation repo to reflect changes made in the new version of the SDK
 
+* Create a pull request (`develop` <— `master`)
+	- Title: “Shopify Mobile Buy SDK Version `VERSION_NUMBER` Release to Develop”
+	- Description
+		- Shopify Mobile Buy SDK banner image
+		- Tag relevant people
+
 ####  * Merge PR before continuing * 
 
 - Create a SDK release on Github
 	- Repo —> Releases
 		- Draft a new release
 		- Create new tag with `VERSION_NUMBER`
+			- Use Terminal, SourceTree or any git client of your choice to create a tag
 		- Set target to version RELEASE_BRANCH
 		- Release Title: `VERSION_NUMBER`
-		- Description: quick summary of changelog
-			- one line descriptions of major changes
-				- dont put PR numbers
-		- Provide download for the SDK in `zip` and `tar.gz`
+		- Description: quick summary of CHANGELOG (same as PR)
+		- Publishing the release will automatically generate `zip` and `tar.gz` files
 
 - push update to CocoaPods
 ####  * you will need to be set up with Trunk in order to update the SDK pod * 
@@ -69,6 +75,4 @@
 			-	set the new tag to `VERSION_NUMBER`
 		-	run `pod lib lint` to to test the syntax of the .podspec file
 		-	`git add -A && git commit -m "Release VERSION_NUMBER."`
-		-	`git tag 'VERSION_NUMBER'`
-		-	`git push --tags`
 		-	`pod trunk push Mobile-Buy-SDK.podspec`
