@@ -49,7 +49,7 @@
 * Review SDK Documentation on Shopify's Help Center (https://help.shopify.com/api/sdks/mobile-buy-sdk/ios)
  	- Might need to make changes to the documentation repo to reflect changes made in the new version of the SDK
 
-* Create a pull request (`develop` <— `master`)
+* Create a pull request (`develop` <— `RELEASE_BRANCH`)
 	- Title: “Shopify Mobile Buy SDK Version `VERSION_NUMBER` Release to Develop”
 	- Description
 		- Shopify Mobile Buy SDK banner image
