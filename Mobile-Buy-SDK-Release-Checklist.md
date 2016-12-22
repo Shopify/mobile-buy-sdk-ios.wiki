@@ -55,6 +55,8 @@
 		- Shopify Mobile Buy SDK banner image
 		- Tag relevant people
 
+(Reference for releases: http://nvie.com/posts/a-successful-git-branching-model/)
+
 ####  * Merge PR before continuing * 
 
 - Create a SDK release on Github
